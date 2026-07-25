@@ -33,7 +33,7 @@ html,body{
     --border-radius-lg: 16px; 
     --border-radius-xl: 20px; 
     --border-radius-2xl: 24px; 
-        
+}
     
 body{
     background-color: var(--bg-primary-color);
@@ -70,7 +70,8 @@ section{
     border: 1px solid var(--border-primary-color);
     flex-grow: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, 30px);
+    grid-template-columns: repeat(auto-fill, minmax(30px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(30px, 1fr));
    
 }
 
@@ -80,3 +81,4 @@ section{
     border: 1px solid var(--border-secondary-color); 
     
 }
+
